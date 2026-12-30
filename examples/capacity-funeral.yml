@@ -1,0 +1,16 @@
+# OFFICIAL-ISH CAPACITY FUNERAL RECORD
+# No actual runners were harmed. They were simply unavailable.
+
+funeral:
+  deceased: "Available GitHub-hosted runner capacity"
+  last_known_status: "queued"
+  mourners:
+    - "The maintainer"
+    - "The workflow file"
+    - "A lonely green checkmark"
+    - "One Mac mini with unrealistic expectations"
+  eulogy: >
+    It came, it queued, it never executed.
+    Its potential was limitless. Its availability was not.
+  flowers: "Please send additional runner capacity instead."
+  dress_code: "YAML red"
