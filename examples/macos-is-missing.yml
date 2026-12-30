@@ -1,0 +1,18 @@
+# INCIDENT: macOS RUNNER NOT FOUND
+# Severity: emotionally critical
+# Status: still queued, probably reading the terms and conditions
+
+incident:
+  title: "The Great macOS Disappearance"
+  platform: "macos-latest"
+  expected: "A runner"
+  received: "A queue position and character development"
+  investigation:
+    - "Checked under the desk."
+    - "Checked behind the Linux runners."
+    - "Asked Windows. Windows said it was updating."
+    - "Sent a search party. Search party got queued."
+  resolution:
+    status: "pending"
+    estimated_arrival: "when the universe permits"
+  final_message: "Have you tried turning the capacity off and on again?"
